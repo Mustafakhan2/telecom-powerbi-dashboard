@@ -13,4 +13,7 @@ Power BI Desktop
 Download the .pbix file and open it in Power BI Desktop.
 
 ## Screenshots
+![Home](home.png)
 ![Overview](overview.png)
+![Comparison](comparison.png)
+![Trends](trends.png)
